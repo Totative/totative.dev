@@ -35,7 +35,7 @@ jobs:
           done
           hdr=$(curl -sI http://127.0.0.1:8080/)
           echo "$hdr"
-          echo "$hdr" | grep -qE '^HTTP/[^ ]+ 200'
+          grep -qE '^HTTP/[^ ]+ 200' <<<"$hdr"
           echo "$hdr" | grep -i '^content-security-policy:' | grep -F "default-src 'none'"
           echo "$hdr" | grep -i '^content-security-policy:' | grep -F "script-src 'self'"
           echo "$hdr" | grep -i '^content-security-policy:' | grep -F "style-src 'self'"
@@ -54,7 +54,7 @@ jobs:
           echo "$hdr" | grep -i '^cross-origin-opener-policy:' | grep -F same-origin
           echo "$hdr" | grep -i '^cross-origin-resource-policy:' | grep -F same-origin
           echo "$hdr" | grep -i '^cache-control:' | grep -F no-cache
-          if echo "$hdr" | grep -qi '^server:'; then echo "Server header present"; exit 1; fi
+          if grep -qi '^server:' <<<"$hdr"; then echo "Server header present"; exit 1; fi
           asset=$(curl -fsS http://127.0.0.1:8080/ | grep -oE '/_astro/[^" ]+' | head -1)
           test -n "$asset"
           ahdr=$(curl -sI "http://127.0.0.1:8080$asset")
@@ -64,5 +64,5 @@ jobs:
           test "$code" = 404
           redir=$(curl -sI -H 'Host: totative.ca' http://127.0.0.1:8080/)
           echo "$redir"
-          echo "$redir" | grep -qE '^HTTP/[^ ]+ 301'
+          grep -qE '^HTTP/[^ ]+ 301' <<<"$redir"
           echo "$redir" | grep -i '^location:' | grep -F 'https://totative.dev/'
