@@ -18,4 +18,6 @@ jobs:
         with:
           fail-on-severity: moderate
           allow-licenses: MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, 0BSD, Unlicense, Zlib, MPL-2.0, CC0-1.0, LicenseRef-scancode-google-patent-license-golang
+          # Fontsource ships webfonts under OFL-1.1, a font licence that permits bundling
+          allow-dependencies-licenses: pkg:npm/%40fontsource-variable/atkinson-hyperlegible-mono, pkg:npm/%40fontsource-variable/atkinson-hyperlegible-next
           comment-summary-in-pr: never
