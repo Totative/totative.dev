@@ -7,7 +7,7 @@ COPY public ./public
 COPY src ./src
 RUN bun run build
 
-FROM caddy:2.11.9@sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b
+FROM caddy:2.11.9@sha256:05d7be1eb161002c57802c6e55758fb833decec4de0ad085a91306d42c7dba41
 RUN addgroup -S -g 1000 caddy && adduser -S -H -u 1000 -G caddy caddy
 COPY --from=build --chown=caddy:caddy /app/dist /usr/share/caddy
 COPY --chown=caddy:caddy Caddyfile /etc/caddy/Caddyfile
