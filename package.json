@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
-    "fast-check": "^4.11.0"
+    "fast-check": "^5.0.1"
   },
   "overrides": {
     "css-what": "^8.1.0"
