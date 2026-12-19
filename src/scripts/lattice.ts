@@ -39,12 +39,12 @@ const VIEWPOINT_CELL = 1
 const CELL_INITIAL = 28
 const plain = (v: number): string => (v < 0 ? `−${-v}` : `${v}`)
 
-interface Point {
+type Point = {
   x: number
   y: number
 }
 
-interface Lattice {
+type Lattice = {
   hero: HTMLElement
   canvas: HTMLCanvasElement
   eye: HTMLElement

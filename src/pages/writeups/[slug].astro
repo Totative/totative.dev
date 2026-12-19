@@ -6,9 +6,9 @@ import { type Writeup, writeupPaths } from '../../lib/writeups.ts'
 
 export const getStaticPaths = writeupPaths
 
-interface Props {
+type Props = {
   writeup: Writeup
-}
+};
 
 const { writeup } = Astro.props
 const { title, description } = writeup.entry.data

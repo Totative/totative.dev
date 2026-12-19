@@ -28,7 +28,7 @@ export const services = [
   },
 ] as const
 
-interface ToolFacts {
+type ToolFacts = {
   /** The library's own one-line description, from its README. */
   summary: string
   /** Latest release tag. */

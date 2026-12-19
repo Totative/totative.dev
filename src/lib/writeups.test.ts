@@ -1,7 +1,7 @@
 // @ts-expect-error bun:test is untyped in this tsconfig
 import { mock } from 'bun:test'
 
-interface Entry {
+type Entry = {
   id: string
   filePath?: string
   body?: string

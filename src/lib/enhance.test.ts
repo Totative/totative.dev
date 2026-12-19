@@ -11,7 +11,7 @@ import {
 
 type Listener = () => void | Promise<void>
 
-interface Doc {
+type Doc = {
   body: MiniEl
   documentElement: MiniEl
   activeElement: MiniEl | null
