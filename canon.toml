@@ -1,4 +1,4 @@
 reconciled = "canon v0.1.0-poc"
 
 [deviations]
-"ts-biome-00006 suspicious/noUnknownAttribute **/*.astro" = "Astro templates are HTML, not React"
+"ts-biomejs-biome-00006 suspicious/noUnknownAttribute **/*.astro" = "Astro templates are HTML, not React"
