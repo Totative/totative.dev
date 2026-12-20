@@ -22,6 +22,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
+    "@rethunk/canon": "^0.1.0",
     "fast-check": "^5.0.1"
   },
   "overrides": {
