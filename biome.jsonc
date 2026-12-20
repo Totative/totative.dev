@@ -58,6 +58,8 @@
       "preset": "all",
 
       "style": {
+        "useConsistentTypeDefinitions": { "level": "on", "options": { "style": "type" } },
+        "noJsxLiterals": "off",
         // canon ts-biome-00041
         "useConsistentTestIt": {
           "level": "error",
@@ -100,7 +102,7 @@
         "noExcessiveLinesPerFile": {
           "level": "error",
           "options": {
-            "maxLines": 500
+            "maxLines": 800
           }
         },
         // canon ts-biome-00008
@@ -186,6 +188,7 @@
       },
 
       "suspicious": {
+        "noArrayIndexKey": "off",
         // canon ts-biome-00035
         "noBitwiseOperators": "off",
         // canon ts-biome-00021
@@ -229,11 +232,8 @@
     // canon ts-biome-00015 — test files
     {
       "includes": [
-        "**/*.spec.ts",
-        "**/*.spec.tsx",
+        "**/*.{spec,test}.{js,jsx,ts,tsx,mjs,mts,cjs,cts}",
         "**/*.pw.ts",
-        "**/*.test.ts",
-        "**/*.test.tsx",
         "**/__tests__/**",
         "**/test/**",
         "**/tests/**"
@@ -286,6 +286,7 @@
             "noConsole": "off",
             "noMisplacedAssertion": "off",
             "noSkippedTests": "off",
+            "noTemplateCurlyInString": "off",
             "useAwait": "off"
           }
         }
@@ -321,10 +322,11 @@
     // canon ts-biome-00017 — build scripts, tooling and config files
     {
       "includes": [
-        "**/*.config.js",
-        "**/*.config.mjs",
-        "**/*.config.ts",
+        "**/*.config.{js,mjs,cjs,ts,mts,cts}",
+        "**/*.mjs",
+        "**/bin/**",
         "**/scripts/**",
+        "build/**",
         "tools/**"
       ],
       "linter": {
@@ -370,7 +372,9 @@
     // canon ts-biome-00027 — ambient declarations
     {
       "includes": ["**/*.d.ts"],
-      "linter": { "rules": { "style": { "noDefaultExport": "off" } } }
+      "linter": {
+        "rules": { "style": { "noDefaultExport": "off", "useConsistentTypeDefinitions": "off" } }
+      }
     },
     // canon ts-biome-00028 — program entry points and loggers
     {
@@ -387,6 +391,10 @@
       "includes": ["**/*.astro"],
       "javascript": { "globals": ["Fragment"] },
       "linter": { "rules": { "suspicious": { "noUnknownAttribute": "off" } } }
+    },
+    {
+      "includes": ["**/content-collections.ts", "**/plugins/index.ts", "**/*-extension/index.ts"],
+      "linter": { "rules": { "style": { "noDefaultExport": "off" } } }
     }
   ]
 }

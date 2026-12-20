@@ -34,7 +34,7 @@ export async function copyText(text: string): Promise<boolean> {
   return ok
 }
 
-export interface CopyOptions {
+export type CopyOptions = {
   label?: string
   done?: string
   /** How long the button says it worked, in ms. */

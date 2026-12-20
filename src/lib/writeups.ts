@@ -1,6 +1,6 @@
 import { type CollectionEntry, getCollection } from 'astro:content'
 
-export interface Writeup {
+export type Writeup = {
   entry: CollectionEntry<'writeups'>
   slug: string
   /** YYYY-MM-DD, as the file name carries it. */
