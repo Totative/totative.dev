@@ -16,8 +16,8 @@
     "@astrojs/sitemap": "^3.7.8",
     "@fontsource-variable/atkinson-hyperlegible-mono": "^5.3.1",
     "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
-    "astro": "^7.5.2",
-    "shiki": "^4.6.1",
+    "astro": "^7.5.3",
+    "shiki": "^4.8.2",
     "typescript": "7.1.2"
   },
   "devDependencies": {
@@ -26,6 +26,7 @@
     "fast-check": "^5.0.1"
   },
   "overrides": {
-    "css-what": "^8.1.0"
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
   }
 }
