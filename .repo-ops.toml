@@ -1,0 +1,2 @@
+[verify]
+online_gates = ["check"]  # bunx downloads @astrojs/check, which the offline pass cannot reach
