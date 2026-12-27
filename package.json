@@ -18,10 +18,10 @@
     "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
     "astro": "^7.5.3",
     "shiki": "^4.8.2",
-    "typescript": "7.1.2"
+    "typescript": "^7.1.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.12",
+    "@biomejs/biome": "^2.6.12",
     "@rethunk/canon": "^0.4.0",
     "fast-check": "^5.0.1"
   },
