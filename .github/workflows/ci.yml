@@ -3,6 +3,7 @@ on:
   pull_request:
   merge_group:
   push:
+    paths-ignore: ["AGENTS.md", "CLAUDE.md", "HUMANS.md", "README.md"]
     branches: [main]
 permissions:
   contents: read
